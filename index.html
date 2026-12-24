@@ -350,7 +350,11 @@
       color: var(--oti-muted);
       border-top: 1px solid var(--oti-line);
     }
-  </style>
+  .oti-mail{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;background:#061f3f;color:white;border-left:6px solid #b80016;padding:18px 20px;margin:0 0 24px;font-size:16px;line-height:1.4}
+.oti-mail strong{display:block;font:bold 24px/1.2 Georgia,serif;margin-bottom:5px}
+.oti-mail a{background:white;color:#061f3f;padding:12px 16px;text-decoration:none;font-weight:bold;border-radius:3px}
+.oti-mail a:hover,.oti-mail a:focus-visible{text-decoration:underline;outline:3px solid #efb334}
+</style>
 </head>
 
 <body>
@@ -378,6 +382,11 @@
       </a>
     </article>
 
+    <aside class="oti-mail" aria-label="Email subscriptions">
+      <div><strong>Have the truth delivered. Or us.</strong>Free email editions <span id="oti-launch">coming soon</span>.</div>
+      <a href="subscribe.html">Subscribe by email →</a>
+    </aside>
+    <script>fetch("https://oti-subscriptions.doremusheller.workers.dev/status",{credentials:"omit"}).then(r=>r.json()).then(s=>{if(s.open)document.getElementById("oti-launch").textContent="available now"}).catch(()=>{});</script>
     <section class="story-search" aria-label="Search OTI stories">
       <label for="story-search">Search the OTI archives</label>
       <div class="story-search-field">
