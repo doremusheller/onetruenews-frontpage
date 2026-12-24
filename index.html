@@ -860,7 +860,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const searchInput = document.querySelector("#story-search");
   const searchStatus = document.querySelector("#search-status");
   const searchResults = document.querySelector("#archive-search-results");
-  const storyIndexPromise = fetch("story-index.json")
+  const edition = document.querySelector(".lead-link")?.getAttribute("href") || "archive";
+  const storyIndexPromise = fetch("story-index.json?lead=" + encodeURIComponent(edition), { cache: "no-cache" })
     .then((response) => {
       if (!response.ok) throw new Error("Story index unavailable");
       return response.json();
