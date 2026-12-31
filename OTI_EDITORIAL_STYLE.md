@@ -1,5 +1,5 @@
 # One True Infotainment — Newsroom Voice & Article Format
-Updated December 29, 2026. Applies to automated, manual, special, and breaking editions.
+Updated December 30, 2026. Applies to automated, manual, special, and breaking editions.
 
 ## Editorial premise
 OTI is a satirical news and political-commentary publication. Each article should **read like a straight news report** rather than a comedy sketch, promotional piece, or joke explanation. The site identifies its satirical identity in its masthead; **do not append the previous jokey satire disclaimer/footer to articles**.
@@ -28,3 +28,16 @@ Reference the structures and pacing in `precut.html`, `cosign.html`, `ourend.htm
 
 ## Last editorial check
 Can the lead work as a news lead? Does each paragraph move the central critique? Are invented quotes clearly a device of a satirical publication? Can the reader infer the indictment without being told what to think? Is the final line the actual end of the piece?
+
+## Editorial vetoes — quality before cadence
+
+OTI is razor-sharp political satire, not a daily quota. A held or skipped edition is preferable to a weak story. Apply these gates before any pitch is scored, and again to the final draft. No numerical score overrides a failed gate.
+
+- **Two-sentence test.** State the central joke and the actual, sourced political indictment in two clear sentences. If either needs a lengthy explanation, reject the concept.
+- **First-read headline.** The reversal and target must be clear and compelling without opening the article. Reject opaque, jargon-heavy or merely topical headlines.
+- **Internal logic.** The fictional procedure must follow recognizably from the real institution's incentives or official rationale. Check causality, economics and stakes. Never invent a nonsensical obligation purely to enable a joke.
+- **Political bite.** Identify who benefits, who pays and what the official justification conceals. Attack the powerful rather than the person bearing the cost.
+- **Comedy and escalation.** Require a funny central premise, two or more distinct beats that sharpen its indictment, and an earned final reversal. Cryptic arithmetic, quirky names and wordplay alone are not punchlines.
+- **Cold editorial read.** Read the headline, lead, body and close without relying on the source briefing. Check that the reader can understand the situation and the joke, and that the draft is sharper than its explanation. Deadpan is a delivery mechanism, not a substitute for wit.
+
+If no genuinely incisive concept survives the second pitch round and final hostile edit, skip the edition. Leave the existing lead and archive alone. No filler, no public alert and no social promotion for a held story. Record the reason privately. This rule applies to automated, manual and special editions.
